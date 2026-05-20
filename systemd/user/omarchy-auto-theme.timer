@@ -1,0 +1,10 @@
+[Unit]
+Description=Check and switch Omarchy theme every 5 min based on sunrise/sunset
+
+[Timer]
+OnStartupSec=10sec
+OnUnitActiveSec=5min
+Persistent=true
+
+[Install]
+WantedBy=timers.target

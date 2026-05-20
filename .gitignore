@@ -1,0 +1,20 @@
+# Browser data (caches, cookies, sessions)
+chromium/
+BraveSoftware/
+Signal/
+
+# App state/caches
+pulse/
+dconf/
+obs-studio/
+obsidian/
+Code/
+Typora/
+teams-for-linux/
+
+# Secrets
+keepassxc/
+
+# Misc generated
+*.ldb
+*.log

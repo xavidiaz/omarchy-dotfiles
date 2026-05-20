@@ -1,0 +1,7 @@
+#Netx deployment configuration
+#Mon May 11 21:58:16 CEST 2026
+deployment.security.jsse.hostmismatch.warning=false
+deployment.javaws.shortcut=ALWAYS
+ows.install4j.propertyUpdate=1778529496501
+deployment.security.level=ALLOW_UNSIGNED
+deployment.security.expired.certificate=true

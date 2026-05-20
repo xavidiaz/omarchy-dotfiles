@@ -1,0 +1,11 @@
+[Unit]
+Description=Kanata key remapper
+After=graphical-session.target
+
+[Service]
+ExecStart=sudo kanata --cfg %h/.config/xavidiaz/kanata.kbd
+Restart=on-failure
+
+[Install]
+WantedBy=graphical-session.target
+

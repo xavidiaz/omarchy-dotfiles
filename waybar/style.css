@@ -1,0 +1,163 @@
+@import "../omarchy/current/theme/waybar.css";
+
+/* --- Global Properties --- */
+* {
+  border: none;
+  border-radius: 0;
+  min-height: 0;
+  font-family: 'JetBrainsMono Nerd Font', sans-serif;
+  font-size: 12px;
+}
+
+/* Apply base colors to the bar itself, not every individual element */
+window#waybar {
+  background-color: @background;
+  color: @foreground;
+}
+
+/* --- Group Margins --- */
+.modules-left {
+  margin-left: 8px;
+}
+
+.modules-right {
+  margin-right: 8px;
+}
+
+/* --- Workspaces --- */
+#workspaces button {
+  all: initial;
+  color: @foreground;
+  padding: 0 6px;
+  margin: 0 2px;
+  min-width: 9px;
+  transition: all 0.2s ease-in-out; /* Smooth hover transition */
+  border-radius: 6px;
+}
+
+#workspaces button.empty {
+  opacity: 0.5;
+}
+
+/* Highlight workspace on hover */
+#workspaces button:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  box-shadow: inherit;
+  text-shadow: inherit;
+}
+
+/* --- Unified Right-Side Modules (Perfect Proportional Spacing) --- */
+#custom-expand-icon,
+#bluetooth,
+#network,
+#custom-nwg,
+#backlight,
+#pulseaudio,
+#memory, /* Added the new memory module here */
+#cpu,
+#battery {
+  padding-left: 10px;  
+  padding-right: 10px;
+  margin: 0;
+  transition: all 0.2s ease-in-out;
+  border-radius: 6px;
+}
+
+/* Highlight modules on hover */
+#bluetooth:hover,
+#network:hover,
+#custom-nwg:hover,
+#pulseaudio:hover,
+#memory:hover,
+#cpu:hover,
+#battery:hover,
+#clock:hover {
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+/* --- Battery Animations --- */
+@keyframes blink {
+  to {
+    color: #f38ba8; /* Red */
+  }
+}
+
+#battery.warning {
+  color: #f9e2af; /* Yellow */
+}
+
+#battery.critical {
+  color: #f38ba8; /* Red */
+  animation: blink 1s steps(2, start) infinite; /* Blinking effect */
+}
+
+/* --- Left & Center Modules --- */
+#custom-omarchy,
+#custom-update {
+  min-width: 16px;
+  margin: 0 8px;
+}
+
+#custom-update {
+  font-size: 10px;
+}
+
+#clock {
+  margin-left: 9px;
+  padding: 0 6px;
+  transition: all 0.2s ease-in-out;
+  border-radius: 6px;
+}
+
+#custom-weather {
+  margin-left: 8px;
+  margin-right: 8px;
+}
+
+#custom-weather.unavailable {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+}
+
+#custom-voxtype {
+  min-width: 12px;
+  margin: 0 0 0 8px;
+}
+
+#custom-voxtype.recording {
+  color: #a55555;
+}
+
+/* --- Indicators --- */
+#custom-screenrecording-indicator,
+#custom-idle-indicator,
+#custom-notification-silencing-indicator {
+  min-width: 12px;
+  margin-left: 5px;
+  margin-right: 0;
+  font-size: 10px;
+  padding-bottom: 1px;
+}
+
+#custom-screenrecording-indicator.active,
+#custom-idle-indicator.active,
+#custom-notification-silencing-indicator.active {
+  color: #a55555; /* Red alert color */
+}
+
+/* --- Tray --- */
+#tray {
+  margin-right: 16px;
+}
+
+/* --- Utilities --- */
+tooltip {
+  background-color: @background;
+  padding: 2px;
+  border-radius: 8px; /* Slightly round the tooltips to match the modern look */
+}
+
+.hidden {
+  opacity: 0;
+}

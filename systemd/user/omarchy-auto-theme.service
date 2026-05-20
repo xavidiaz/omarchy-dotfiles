@@ -1,0 +1,12 @@
+[Unit]
+Description=Auto switch Omarchy theme based on sunrise/sunset
+After=graphical-session.target
+
+[Service]
+Type=oneshot
+ExecStart=%h/.local/bin/omarchy-auto-theme
+Environment=DISPLAY=:0
+Environment=WAYLAND_DISPLAY=wayland-1
+
+[Install]
+WantedBy=default.target
