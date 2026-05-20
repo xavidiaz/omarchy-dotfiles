@@ -1,0 +1,8 @@
+brave-bin
+dmg2img
+dmg2img-debug
+kanata
+linux-apfs-rw-dkms-git
+netcoredbg-bin
+sunwait
+zsa-keymapp-bin
