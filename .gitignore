@@ -18,3 +18,4 @@ keepassxc/
 # Misc generated
 *.ldb
 *.log
+hypr/monitors.conf
